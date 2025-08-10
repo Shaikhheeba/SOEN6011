@@ -10,7 +10,7 @@ import javax.swing.JTextField;
 import javax.swing.SwingUtilities;
 
 /**
- * Standard deviation calculator GUI application.
+ * Standard deviation calculator GUI application
  */
 public class StandardDeviationGui extends JFrame {
 
